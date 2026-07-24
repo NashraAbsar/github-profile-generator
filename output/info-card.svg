@@ -1,0 +1,589 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+width="330"
+height="620"
+viewBox="0 0 330 620">
+
+<defs>
+
+<linearGradient id="bg"
+x1="0%"
+y1="0%"
+x2="100%"
+y2="100%">
+
+<stop offset="0%" stop-color="#161b22"/>
+<stop offset="100%" stop-color="#0d1117"/>
+
+</linearGradient>
+
+<filter id="shadow">
+
+<feDropShadow
+dx="0"
+dy="6"
+stdDeviation="10"
+flood-color="#000000"
+flood-opacity="0.45"/>
+
+</filter>
+
+</defs>
+
+<rect
+width="100%"
+height="100%"
+rx="20"
+fill="url(#bg)"
+filter="url(#shadow)"
+stroke="#30363d"/>
+
+<text
+x="25"
+y="40"
+font-size="22"
+font-family="Segoe UI"
+fill="#ffffff"
+font-weight="bold">
+
+About
+
+</text>
+
+<g opacity="0" transform="translate(0,8)">
+
+<animate
+attributeName="opacity"
+from="0"
+to="1"
+begin="0.0s"
+dur="0.35s"
+fill="freeze"/>
+
+<animateTransform
+attributeName="transform"
+type="translate"
+from="0 8"
+to="0 0"
+begin="0.0s"
+dur="0.35s"
+fill="freeze"/>
+
+<text
+x="25"
+y="80"
+font-family="Consolas"
+font-size="14"
+fill="#ffffff">
+
+👤 Name
+
+</text>
+
+<text
+x="150"
+y="80"
+font-family="Consolas"
+font-size="14"
+fill="#c9d1d9">
+
+NashraAbsar
+
+</text>
+
+</g>
+
+<g opacity="0" transform="translate(0,8)">
+
+<animate
+attributeName="opacity"
+from="0"
+to="1"
+begin="0.12s"
+dur="0.35s"
+fill="freeze"/>
+
+<animateTransform
+attributeName="transform"
+type="translate"
+from="0 8"
+to="0 0"
+begin="0.12s"
+dur="0.35s"
+fill="freeze"/>
+
+<text
+x="25"
+y="114"
+font-family="Consolas"
+font-size="14"
+fill="#58a6ff">
+
+💻 Role
+
+</text>
+
+<text
+x="150"
+y="114"
+font-family="Consolas"
+font-size="14"
+fill="#c9d1d9">
+
+Python Developer
+
+</text>
+
+</g>
+
+<g opacity="0" transform="translate(0,8)">
+
+<animate
+attributeName="opacity"
+from="0"
+to="1"
+begin="0.24s"
+dur="0.35s"
+fill="freeze"/>
+
+<animateTransform
+attributeName="transform"
+type="translate"
+from="0 8"
+to="0 0"
+begin="0.24s"
+dur="0.35s"
+fill="freeze"/>
+
+<text
+x="25"
+y="148"
+font-family="Consolas"
+font-size="14"
+fill="#7ee787">
+
+📚 Learning
+
+</text>
+
+<text
+x="150"
+y="148"
+font-family="Consolas"
+font-size="14"
+fill="#c9d1d9">
+
+DSA & Web Dev
+
+</text>
+
+</g>
+
+<g opacity="0" transform="translate(0,8)">
+
+<animate
+attributeName="opacity"
+from="0"
+to="1"
+begin="0.36s"
+dur="0.35s"
+fill="freeze"/>
+
+<animateTransform
+attributeName="transform"
+type="translate"
+from="0 8"
+to="0 0"
+begin="0.36s"
+dur="0.35s"
+fill="freeze"/>
+
+<text
+x="25"
+y="182"
+font-family="Consolas"
+font-size="14"
+fill="#f2cc60">
+
+🎯 Goal
+
+</text>
+
+<text
+x="150"
+y="182"
+font-family="Consolas"
+font-size="14"
+fill="#c9d1d9">
+
+Open Source
+
+</text>
+
+</g>
+
+<line
+x1="20"
+y1="216"
+x2="310"
+y2="216"
+stroke="#30363d"/>
+
+<text
+x="25"
+y="251"
+font-family="Segoe UI"
+font-size="20"
+font-weight="bold"
+fill="#ffffff">
+
+Stack
+
+</text>
+
+<g opacity="0" transform="translate(0,8)">
+
+<animate
+attributeName="opacity"
+from="0"
+to="1"
+begin="0.6s"
+dur="0.35s"
+fill="freeze"/>
+
+<animateTransform
+attributeName="transform"
+type="translate"
+from="0 8"
+to="0 0"
+begin="0.6s"
+dur="0.35s"
+fill="freeze"/>
+
+<text
+x="40"
+y="286"
+font-family="Consolas"
+font-size="14"
+fill="#58a6ff">
+
+• 🐍 Python
+
+</text>
+
+</g>
+
+<g opacity="0" transform="translate(0,8)">
+
+<animate
+attributeName="opacity"
+from="0"
+to="1"
+begin="0.68s"
+dur="0.35s"
+fill="freeze"/>
+
+<animateTransform
+attributeName="transform"
+type="translate"
+from="0 8"
+to="0 0"
+begin="0.68s"
+dur="0.35s"
+fill="freeze"/>
+
+<text
+x="40"
+y="316"
+font-family="Consolas"
+font-size="14"
+fill="#f97316">
+
+• 🌐 HTML
+
+</text>
+
+</g>
+
+<g opacity="0" transform="translate(0,8)">
+
+<animate
+attributeName="opacity"
+from="0"
+to="1"
+begin="0.76s"
+dur="0.35s"
+fill="freeze"/>
+
+<animateTransform
+attributeName="transform"
+type="translate"
+from="0 8"
+to="0 0"
+begin="0.76s"
+dur="0.35s"
+fill="freeze"/>
+
+<text
+x="40"
+y="346"
+font-family="Consolas"
+font-size="14"
+fill="#38bdf8">
+
+• 🎨 CSS
+
+</text>
+
+</g>
+
+<g opacity="0" transform="translate(0,8)">
+
+<animate
+attributeName="opacity"
+from="0"
+to="1"
+begin="0.84s"
+dur="0.35s"
+fill="freeze"/>
+
+<animateTransform
+attributeName="transform"
+type="translate"
+from="0 8"
+to="0 0"
+begin="0.84s"
+dur="0.35s"
+fill="freeze"/>
+
+<text
+x="40"
+y="376"
+font-family="Consolas"
+font-size="14"
+fill="#f43f5e">
+
+• 🔧 Git
+
+</text>
+
+</g>
+
+<g opacity="0" transform="translate(0,8)">
+
+<animate
+attributeName="opacity"
+from="0"
+to="1"
+begin="0.92s"
+dur="0.35s"
+fill="freeze"/>
+
+<animateTransform
+attributeName="transform"
+type="translate"
+from="0 8"
+to="0 0"
+begin="0.92s"
+dur="0.35s"
+fill="freeze"/>
+
+<text
+x="40"
+y="406"
+font-family="Consolas"
+font-size="14"
+fill="#22c55e">
+
+• ⚡ VS Code
+
+</text>
+
+</g>
+
+<line
+x1="20"
+y1="436"
+x2="310"
+y2="436"
+stroke="#30363d"/>
+
+<text
+x="25"
+y="471"
+font-family="Segoe UI"
+font-size="20"
+font-weight="bold"
+fill="#ffffff">
+
+Highlights
+
+</text>
+
+<g opacity="0" transform="translate(0,8)">
+
+<animate
+attributeName="opacity"
+from="0"
+to="1"
+begin="1.2s"
+dur="0.35s"
+fill="freeze"/>
+
+<animateTransform
+attributeName="transform"
+type="translate"
+from="0 8"
+to="0 0"
+begin="1.2s"
+dur="0.35s"
+fill="freeze"/>
+
+<text
+x="40"
+y="506"
+font-family="Consolas"
+font-size="14"
+fill="#7ee787">
+
+✔ Netflix Clone
+
+</text>
+
+</g>
+
+<g opacity="0" transform="translate(0,8)">
+
+<animate
+attributeName="opacity"
+from="0"
+to="1"
+begin="1.28s"
+dur="0.35s"
+fill="freeze"/>
+
+<animateTransform
+attributeName="transform"
+type="translate"
+from="0 8"
+to="0 0"
+begin="1.28s"
+dur="0.35s"
+fill="freeze"/>
+
+<text
+x="40"
+y="534"
+font-family="Consolas"
+font-size="14"
+fill="#7ee787">
+
+✔ GitHub Profile Generator
+
+</text>
+
+</g>
+
+<g opacity="0" transform="translate(0,8)">
+
+<animate
+attributeName="opacity"
+from="0"
+to="1"
+begin="1.36s"
+dur="0.35s"
+fill="freeze"/>
+
+<animateTransform
+attributeName="transform"
+type="translate"
+from="0 8"
+to="0 0"
+begin="1.36s"
+dur="0.35s"
+fill="freeze"/>
+
+<text
+x="40"
+y="562"
+font-family="Consolas"
+font-size="14"
+fill="#7ee787">
+
+✔ Learning Data Structures
+
+</text>
+
+</g>
+
+<g opacity="0" transform="translate(0,8)">
+
+<animate
+attributeName="opacity"
+from="0"
+to="1"
+begin="1.44s"
+dur="0.35s"
+fill="freeze"/>
+
+<animateTransform
+attributeName="transform"
+type="translate"
+from="0 8"
+to="0 0"
+begin="1.44s"
+dur="0.35s"
+fill="freeze"/>
+
+<text
+x="40"
+y="590"
+font-family="Consolas"
+font-size="14"
+fill="#7ee787">
+
+✔ Open Source Journey
+
+</text>
+
+</g>
+
+<line
+x1="20"
+y1="585"
+x2="310"
+y2="585"
+stroke="#00f7ff"
+stroke-width="1"
+opacity="0.35">
+
+<animate
+attributeName="opacity"
+values="0.15;0.6;0.15"
+dur="4s"
+repeatCount="indefinite"/>
+
+</line>
+
+<text
+x="25"
+y="608"
+font-family="Segoe UI"
+font-size="11"
+fill="#8b949e">
+
+Generated with Python • SVG • SMIL
+
+</text>
+
+<text
+x="305"
+y="608"
+text-anchor="end"
+font-family="Segoe UI"
+font-size="11"
+fill="#8b949e">
+
+NashraAbsar
+
+</text>
+</svg>
