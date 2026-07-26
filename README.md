@@ -6,7 +6,7 @@ Welcome to my GitHub Profile!
 
 ## About Me
 
-Python Developer • DSA Learner • Web Development Enthusiast
+Python Developer • DSA Learner 
 
 
 <table>
